@@ -1,0 +1,452 @@
+<xml>
+<set name="HXCPP_API_LEVEL" value="430" />
+<files id="haxe">
+<compilerflag value="-Iinclude"/>
+  <file name="src/sys/io/File.cpp" >
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/sys/io/File.h"/>
+  </file>
+  <file name="src/sys/FileSystem.cpp" >
+   <depend name="include/haxe/io/Path.h"/>
+   <depend name="include/sys/FileSystem.h"/>
+  </file>
+  <file name="src/sdl/_Types/SDLMouseButton_Impl_.cpp" >
+   <depend name="include/sdl/_Types/SDLMouseButton_Impl_.h"/>
+  </file>
+  <file name="src/sdl/Types.cpp" >
+   <depend name="include/sdl/Types.h"/>
+  </file>
+  <file name="src/pear/utils/helpers/GladHelper.cpp" >
+   <depend name="include/pear/utils/helpers/GladHelper.h"/>
+  </file>
+  <file name="src/pear/utils/formats/SoundFormat.cpp" >
+   <depend name="include/pear/utils/formats/SoundFormat.h"/>
+  </file>
+  <file name="src/pear/utils/formats/ImageFormat.cpp" >
+   <depend name="include/pear/utils/formats/ImageFormat.h"/>
+  </file>
+  <file name="src/pear/utils/extensions/ByteTools.cpp" >
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/Encoding.h"/>
+   <depend name="include/pear/utils/extensions/ByteTools.h"/>
+   <depend name="include/pear/utils/formats/ImageFormat.h"/>
+   <depend name="include/pear/utils/formats/SoundFormat.h"/>
+  </file>
+  <file name="src/pear/utils/_Color/Color_Impl_.cpp" >
+   <depend name="include/EReg.h"/>
+   <depend name="include/Std.h"/>
+   <depend name="include/StringTools.h"/>
+   <depend name="include/haxe/IMap.h"/>
+   <depend name="include/haxe/ds/StringMap.h"/>
+   <depend name="include/pear/utils/_Color/Color_Impl_.h"/>
+  </file>
+  <file name="src/pear/system/backends/SoundBackend.cpp" >
+   <depend name="include/haxe/Log.h"/>
+   <depend name="include/pear/sound/Sound.h"/>
+   <depend name="include/pear/system/backends/SoundBackend.h"/>
+  </file>
+  <file name="src/pear/sound/SoundHelper.cpp" >
+   <depend name="include/format/wav/Reader.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/BytesInput.h"/>
+   <depend name="include/haxe/io/Input.h"/>
+   <depend name="include/pear/sound/SoundHelper.h"/>
+   <depend name="include/pear/utils/extensions/ByteTools.h"/>
+   <depend name="include/pear/utils/formats/SoundFormat.h"/>
+  </file>
+  <file name="src/pear/sound/Sound.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/pear/sound/Sound.h"/>
+   <depend name="include/pear/sound/SoundHelper.h"/>
+   <depend name="include/pear/system/backends/SoundBackend.h"/>
+   <depend name="include/sys/io/File.h"/>
+  </file>
+  <file name="src/pear/opengl/utils/_VectorsData/VectorsData_Impl_.cpp" >
+   <depend name="include/pear/opengl/utils/_VectorsData/VectorsData_Impl_.h"/>
+  </file>
+  <file name="src/pear/opengl/buffers/VBO.cpp" >
+   <depend name="include/pear/opengl/buffers/IBO.h"/>
+   <depend name="include/pear/opengl/buffers/VBO.h"/>
+  </file>
+  <file name="src/pear/opengl/buffers/VAO.cpp" >
+   <depend name="include/pear/opengl/buffers/IBO.h"/>
+   <depend name="include/pear/opengl/buffers/VAO.h"/>
+   <depend name="include/pear/opengl/buffers/VBO.h"/>
+  </file>
+  <file name="src/pear/opengl/buffers/EBO.cpp" >
+   <depend name="include/pear/opengl/buffers/EBO.h"/>
+   <depend name="include/pear/opengl/buffers/IBO.h"/>
+  </file>
+  <file name="src/pear/opengl/buffers/IBO.cpp" >
+   <depend name="include/pear/opengl/buffers/IBO.h"/>
+  </file>
+  <file name="src/pear/opengl/ShaderDefaults.cpp" >
+   <depend name="include/pear/opengl/ShaderDefaults.h"/>
+  </file>
+  <file name="src/pear/opengl/Shader.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/pear/core/Window.h"/>
+   <depend name="include/pear/math/BaseMatrix3x3.h"/>
+   <depend name="include/pear/math/BaseMatrix4x4.h"/>
+   <depend name="include/pear/math/BaseVector2.h"/>
+   <depend name="include/pear/math/BaseVector3.h"/>
+   <depend name="include/pear/math/BaseVector4.h"/>
+   <depend name="include/pear/opengl/Shader.h"/>
+   <depend name="include/pear/opengl/ShaderDefaults.h"/>
+   <depend name="include/sys/FileSystem.h"/>
+   <depend name="include/sys/io/File.h"/>
+  </file>
+  <file name="src/pear/math/BaseVector4.cpp" >
+   <depend name="include/pear/math/BaseVector4.h"/>
+  </file>
+  <file name="src/pear/math/_Vector4/Vector4_Impl_.cpp" >
+   <depend name="include/pear/math/BaseVector4.h"/>
+   <depend name="include/pear/math/_Vector4/Vector4_Impl_.h"/>
+  </file>
+  <file name="src/pear/math/BaseVector3.cpp" >
+   <depend name="include/pear/math/BaseVector3.h"/>
+   <depend name="include/pear/math/_Vector3/Vector3_Impl_.h"/>
+  </file>
+  <file name="src/pear/math/_Vector3/Vector3_Impl_.cpp" >
+   <depend name="include/pear/math/BaseVector3.h"/>
+   <depend name="include/pear/math/_Vector3/Vector3_Impl_.h"/>
+  </file>
+  <file name="src/pear/math/BaseVector2.cpp" >
+   <depend name="include/haxe/Log.h"/>
+   <depend name="include/pear/math/BaseVector2.h"/>
+  </file>
+  <file name="src/pear/math/_Vector2/Vector2_Impl_.cpp" >
+   <depend name="include/pear/math/BaseVector2.h"/>
+   <depend name="include/pear/math/_Vector2/Vector2_Impl_.h"/>
+  </file>
+  <file name="src/pear/math/Rectangle.cpp" >
+   <depend name="include/pear/math/Rectangle.h"/>
+  </file>
+  <file name="src/pear/math/BaseMatrix4x4.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/pear/math/BaseMatrix4x4.h"/>
+   <depend name="include/pear/math/BaseVector3.h"/>
+   <depend name="include/pear/math/BaseVector4.h"/>
+   <depend name="include/pear/math/_Vector3/Vector3_Impl_.h"/>
+   <depend name="include/pear/math/_Vector4/Vector4_Impl_.h"/>
+  </file>
+  <file name="src/pear/math/_Matrix4x4/Matrix4x4_Impl_.cpp" >
+   <depend name="include/pear/math/BaseMatrix4x4.h"/>
+   <depend name="include/pear/math/BaseVector3.h"/>
+   <depend name="include/pear/math/_Matrix4x4/Matrix4x4_Impl_.h"/>
+  </file>
+  <file name="src/pear/math/BaseMatrix3x3.cpp" >
+   <depend name="include/pear/math/BaseMatrix3x3.h"/>
+   <depend name="include/pear/math/BaseVector2.h"/>
+   <depend name="include/pear/math/BaseVector3.h"/>
+   <depend name="include/pear/math/_Vector2/Vector2_Impl_.h"/>
+   <depend name="include/pear/math/_Vector3/Vector3_Impl_.h"/>
+  </file>
+  <file name="src/pear/math/_Matrix3x3/Matrix3x3_Impl_.cpp" >
+   <depend name="include/pear/math/BaseMatrix3x3.h"/>
+   <depend name="include/pear/math/_Matrix3x3/Matrix3x3_Impl_.h"/>
+  </file>
+  <file name="src/pear/math/Angle.cpp" >
+   <depend name="include/pear/math/Angle.h"/>
+  </file>
+  <file name="src/pear/display/BitmapData.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/format/png/Reader.h"/>
+   <depend name="include/format/png/Tools.h"/>
+   <depend name="include/haxe/ds/List.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/BytesInput.h"/>
+   <depend name="include/haxe/io/Encoding.h"/>
+   <depend name="include/haxe/io/Input.h"/>
+   <depend name="include/pear/display/BitmapData.h"/>
+   <depend name="include/pear/math/BaseMatrix4x4.h"/>
+   <depend name="include/pear/math/BaseVector4.h"/>
+   <depend name="include/pear/math/Rectangle.h"/>
+   <depend name="include/pear/math/_Vector4/Vector4_Impl_.h"/>
+   <depend name="include/pear/utils/_Color/Color_Impl_.h"/>
+   <depend name="include/pear/utils/extensions/ByteTools.h"/>
+   <depend name="include/pear/utils/formats/ImageFormat.h"/>
+  </file>
+  <file name="src/pear/display/Bitmap.cpp" >
+   <depend name="include/pear/display/Bitmap.h"/>
+   <depend name="include/pear/display/BitmapData.h"/>
+   <depend name="include/pear/math/BaseMatrix4x4.h"/>
+   <depend name="include/pear/math/BaseVector2.h"/>
+   <depend name="include/pear/math/BaseVector3.h"/>
+   <depend name="include/pear/math/BaseVector4.h"/>
+   <depend name="include/pear/math/_Vector2/Vector2_Impl_.h"/>
+   <depend name="include/pear/math/_Vector3/Vector3_Impl_.h"/>
+   <depend name="include/pear/math/_Vector4/Vector4_Impl_.h"/>
+   <depend name="include/pear/opengl/Shader.h"/>
+   <depend name="include/pear/opengl/ShaderDefaults.h"/>
+   <depend name="include/pear/opengl/buffers/EBO.h"/>
+   <depend name="include/pear/opengl/buffers/IBO.h"/>
+   <depend name="include/pear/opengl/buffers/VAO.h"/>
+   <depend name="include/pear/opengl/buffers/VBO.h"/>
+   <depend name="include/pear/opengl/utils/_VectorsData/VectorsData_Impl_.h"/>
+   <depend name="include/pear/utils/_Color/Color_Impl_.h"/>
+  </file>
+  <file name="src/pear/core/macro/ApplicationMacro.cpp" >
+   <depend name="include/pear/core/macro/ApplicationMacro.h"/>
+  </file>
+  <file name="src/pear/core/Window.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/pear/core/Application.h"/>
+   <depend name="include/pear/core/Engine.h"/>
+   <depend name="include/pear/core/Window.h"/>
+   <depend name="include/pear/math/BaseMatrix4x4.h"/>
+   <depend name="include/pear/math/_Matrix4x4/Matrix4x4_Impl_.h"/>
+  </file>
+  <file name="src/pear/core/Engine.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/pear/core/Application.h"/>
+   <depend name="include/pear/core/Engine.h"/>
+   <depend name="include/pear/core/Window.h"/>
+   <depend name="include/pear/system/backends/SoundBackend.h"/>
+  </file>
+  <file name="src/haxe/zip/Uncompress.cpp" >
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/BytesBuffer.h"/>
+   <depend name="include/haxe/io/Error.h"/>
+   <depend name="include/haxe/zip/FlushMode.h"/>
+   <depend name="include/haxe/zip/Uncompress.h"/>
+  </file>
+  <file name="src/haxe/zip/FlushMode.cpp" >
+   <depend name="include/haxe/zip/FlushMode.h"/>
+  </file>
+  <file name="src/haxe/zip/Compress.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/zip/Compress.h"/>
+   <depend name="include/haxe/zip/FlushMode.h"/>
+  </file>
+  <file name="src/haxe/iterators/ArrayIterator.cpp" >
+   <depend name="include/haxe/iterators/ArrayIterator.h"/>
+  </file>
+  <file name="src/haxe/io/Path.cpp" >
+   <depend name="include/haxe/io/Path.h"/>
+  </file>
+  <file name="src/haxe/io/Error.cpp" >
+   <depend name="include/haxe/io/Error.h"/>
+  </file>
+  <file name="src/haxe/io/Eof.cpp" >
+   <depend name="include/haxe/io/Eof.h"/>
+  </file>
+  <file name="src/haxe/io/Encoding.cpp" >
+   <depend name="include/haxe/io/Encoding.h"/>
+  </file>
+  <file name="src/haxe/io/BytesInput.cpp" >
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/BytesInput.h"/>
+   <depend name="include/haxe/io/Eof.h"/>
+   <depend name="include/haxe/io/Error.h"/>
+   <depend name="include/haxe/io/Input.h"/>
+  </file>
+  <file name="src/haxe/io/Input.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/haxe/Exception.h"/>
+   <depend name="include/haxe/ValueException.h"/>
+   <depend name="include/haxe/exceptions/NotImplementedException.h"/>
+   <depend name="include/haxe/exceptions/PosException.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/Encoding.h"/>
+   <depend name="include/haxe/io/Eof.h"/>
+   <depend name="include/haxe/io/Error.h"/>
+   <depend name="include/haxe/io/Input.h"/>
+  </file>
+  <file name="src/haxe/io/BytesBuffer.cpp" >
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/BytesBuffer.h"/>
+  </file>
+  <file name="src/haxe/io/Bytes.cpp" >
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/Encoding.h"/>
+   <depend name="include/haxe/io/Error.h"/>
+  </file>
+  <file name="src/haxe/exceptions/NotImplementedException.cpp" >
+   <depend name="include/haxe/Exception.h"/>
+   <depend name="include/haxe/exceptions/NotImplementedException.h"/>
+   <depend name="include/haxe/exceptions/PosException.h"/>
+  </file>
+  <file name="src/haxe/exceptions/PosException.cpp" >
+   <depend name="include/haxe/Exception.h"/>
+   <depend name="include/haxe/exceptions/PosException.h"/>
+  </file>
+  <file name="src/haxe/ds/StringMap.cpp" >
+   <depend name="include/haxe/IMap.h"/>
+   <depend name="include/haxe/ds/StringMap.h"/>
+   <depend name="include/haxe/iterators/ArrayIterator.h"/>
+  </file>
+  <file name="src/haxe/ds/_List/ListNode.cpp" >
+   <depend name="include/haxe/ds/_List/ListNode.h"/>
+  </file>
+  <file name="src/haxe/ds/List.cpp" >
+   <depend name="include/haxe/ds/List.h"/>
+   <depend name="include/haxe/ds/_List/ListNode.h"/>
+  </file>
+  <file name="src/haxe/ValueException.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/haxe/Exception.h"/>
+   <depend name="include/haxe/ValueException.h"/>
+  </file>
+  <file name="src/haxe/NativeStackTrace.cpp" >
+   <depend name="include/haxe/NativeStackTrace.h"/>
+  </file>
+  <file name="src/haxe/Log.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/haxe/Log.h"/>
+  </file>
+  <file name="src/haxe/Exception.cpp" >
+   <depend name="include/haxe/Exception.h"/>
+   <depend name="include/haxe/NativeStackTrace.h"/>
+  </file>
+  <file name="src/format/wav/Reader.cpp" >
+   <depend name="include/Std.h"/>
+   <depend name="include/format/wav/Reader.h"/>
+   <depend name="include/format/wav/WAVEFormat.h"/>
+   <depend name="include/haxe/Exception.h"/>
+   <depend name="include/haxe/ValueException.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/Encoding.h"/>
+   <depend name="include/haxe/io/Eof.h"/>
+   <depend name="include/haxe/io/Input.h"/>
+  </file>
+  <file name="src/format/wav/WAVEFormat.cpp" >
+   <depend name="include/format/wav/WAVEFormat.h"/>
+  </file>
+  <file name="src/format/tools/Inflate.cpp" >
+   <depend name="include/format/tools/Inflate.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/zip/Uncompress.h"/>
+  </file>
+  <file name="src/format/tools/Deflate.cpp" >
+   <depend name="include/format/tools/Deflate.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/zip/Compress.h"/>
+  </file>
+  <file name="src/format/png/Tools.cpp" >
+   <depend name="include/format/png/Chunk.h"/>
+   <depend name="include/format/png/Color.h"/>
+   <depend name="include/format/png/Tools.h"/>
+   <depend name="include/format/tools/Deflate.h"/>
+   <depend name="include/format/tools/Inflate.h"/>
+   <depend name="include/haxe/ds/List.h"/>
+   <depend name="include/haxe/ds/_List/ListNode.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/BytesBuffer.h"/>
+  </file>
+  <file name="src/format/png/Reader.cpp" >
+   <depend name="include/format/png/Chunk.h"/>
+   <depend name="include/format/png/Color.h"/>
+   <depend name="include/format/png/Reader.h"/>
+   <depend name="include/haxe/ds/List.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+   <depend name="include/haxe/io/BytesInput.h"/>
+   <depend name="include/haxe/io/Encoding.h"/>
+   <depend name="include/haxe/io/Input.h"/>
+  </file>
+  <file name="src/format/png/Chunk.cpp" >
+   <depend name="include/format/png/Chunk.h"/>
+   <depend name="include/haxe/io/Bytes.h"/>
+  </file>
+  <file name="src/format/png/Color.cpp" >
+   <depend name="include/format/png/Color.h"/>
+  </file>
+  <file name="src/haxe/IMap.cpp" >
+   <depend name="include/haxe/IMap.h"/>
+  </file>
+  <file name="src/Type.cpp" >
+   <depend name="include/Type.h"/>
+  </file>
+  <file name="src/StringTools.cpp" >
+   <depend name="include/StringTools.h"/>
+  </file>
+  <file name="src/Std.cpp" >
+   <depend name="include/Std.h"/>
+  </file>
+  <file name="src/Main.cpp" >
+   <depend name="include/Main.h"/>
+   <depend name="include/Std.h"/>
+   <depend name="include/Type.h"/>
+   <depend name="include/pear/core/Application.h"/>
+   <depend name="include/pear/core/Engine.h"/>
+   <depend name="include/pear/core/Window.h"/>
+   <depend name="include/pear/display/Bitmap.h"/>
+   <depend name="include/pear/display/BitmapData.h"/>
+   <depend name="include/pear/math/Angle.h"/>
+   <depend name="include/pear/math/BaseVector2.h"/>
+   <depend name="include/pear/math/BaseVector3.h"/>
+   <depend name="include/pear/math/_Vector2/Vector2_Impl_.h"/>
+   <depend name="include/pear/sound/Sound.h"/>
+   <depend name="include/pear/utils/_Color/Color_Impl_.h"/>
+  </file>
+  <file name="src/pear/core/Application.cpp" >
+   <depend name="include/pear/core/Application.h"/>
+   <depend name="include/pear/core/Engine.h"/>
+   <depend name="include/pear/system/backends/SoundBackend.h"/>
+  </file>
+  <file name="src/EReg.cpp" >
+   <depend name="include/EReg.h"/>
+  </file>
+  <file name="src/__boot__.cpp" >
+   <depend name="include/pear/utils/formats/SoundFormat.h"/>
+   <depend name="include/pear/utils/formats/ImageFormat.h"/>
+   <depend name="include/haxe/zip/FlushMode.h"/>
+   <depend name="include/haxe/io/Error.h"/>
+   <depend name="include/haxe/io/Encoding.h"/>
+   <depend name="include/format/wav/WAVEFormat.h"/>
+   <depend name="include/format/png/Chunk.h"/>
+   <depend name="include/format/png/Color.h"/>
+   <depend name="include/sdl/_Types/SDLMouseButton_Impl_.h"/>
+   <depend name="include/pear/utils/_Color/Color_Impl_.h"/>
+   <depend name="include/pear/system/backends/SoundBackend.h"/>
+   <depend name="include/pear/opengl/ShaderDefaults.h"/>
+   <depend name="include/pear/core/Window.h"/>
+   <depend name="include/pear/core/Engine.h"/>
+   <depend name="include/haxe/Log.h"/>
+   <depend name="include/Main.h"/>
+  </file>
+  <file name="src/__files__.cpp" if='HXCPP_DEBUGGER'>
+  </file>
+   <file name="${HXCPP}/src/hx/NoFiles.cpp" unless="HXCPP_DEBUGGER" />
+  <file name="src/__resources__.cpp" >
+  </file>
+</files>
+<files id="__lib__">
+<compilerflag value="-Iinclude"/>
+  <file name="src/__lib__.cpp" >
+   <depend name="include/Main.h"/>
+   <depend name="include/pear/core/Application.h"/>
+  </file>
+</files>
+<files id="__main__">
+<compilerflag value="-Iinclude"/>
+  <file name="src/__main__.cpp" >
+   <depend name="include/Main.h"/>
+   <depend name="include/pear/core/Application.h"/>
+  </file>
+</files>
+<files id="__resources__">
+</files>
+<files id="__externs__">
+</files>
+<set name="HAXE_OUTPUT" value="Main" />
+<include name="${HXCPP}/build-tool/BuildCommon.xml"/>
+<include name="${HXCPP}/src/hx/libs/regexp/Build.xml"/>
+<include name="${haxelib:hxopenal}/include.xml" />
+<include name="${haxelib:hxopenal}/include.xml" />
+<include name="${HXCPP}/src/hx/libs/std/Build.xml"/>
+<include name="${HXCPP}/src/hx/libs/std/Build.xml"/>
+<include name="${haxelib:hxglad}/include.xml"/>
+<include name="${haxelib:hxglad}/include.xml"/>
+<include name="${haxelib:hxglad}/include.xml"/>
+<include name="${HXCPP}/src/hx/libs/zlib/Build.xml" />
+<include name="${HXCPP}/src/hx/libs/zlib/Build.xml"/>
+<include name="${haxelib:hxsdl}/include.xml"/>
+<include name="${haxelib:hxstb_image}/include.xml"/>
+<include name="${haxelib:hxstb_image}/include.xml"/>
+<include name="${haxelib:hxstb_image}/include.xml"/>
+<include name="${HXCPP}/src/hx/libs/std/Build.xml"/>
+<error value="Hxcpp is out of date - please update" unlessApi="430" />
+</xml>

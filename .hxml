@@ -1,0 +1,17 @@
+--library pear
+
+--macro pear.core.macro.CompilerMacro.build()
+
+--main Main
+
+--cpp bin/cpp
+
+--next
+
+--library pear
+
+--macro pear.core.macro.CompilerMacro.postBuild()
+
+--cmd cd export/cpp
+--cmd Main
+--cmd cd ../../
